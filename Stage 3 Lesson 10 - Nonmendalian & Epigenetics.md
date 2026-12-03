@@ -2,39 +2,71 @@
 ## Nonmendelian inheritance
 * Not all gens from both parents equally distribute to offspring, and not equally expressed
 * **Types**
-  - mitochondrial inheritance
-  - mosaicism
+  - Mitochondrial inheritance
+  - Mosaicism (germline and somatic)
   - UPD
-  - genomic imprinting
+  - Imprinting
+
 ## Epigenetics
-* study of changes in gene function that can be inherited, do not entail in DNA sequence change
-* normal epigenetic functions: control embryonic and somatic cell function, X-inactivation, genomic imprinting
+* study of changes in gene function that can be inherited: modification of genome that changes gene expression but not in sequence
+* normal epigenetic functions:
+  - control embryonic and somatic cell function
+  - X-inactivation
+  - genomic imprinting
 * **Types**
   - Genomic imprinting and UPD are part of epigenetics
   - other biochemical factors:
     - methylation of CpG dinucleotides
     - acetylation
     - methylation of histones
+    - ncRNA-associated gene silencing
     - other changes in chromatin
-* epigenetic changes are very importance in disease biology
+* Epigenome is comprised of chemical compound and protein
+  - attach and "mark: genome
+  - marks can be maintained during cell division(mitosis & meiosis)
 <img width="460" height="450" alt="image" src="https://github.com/user-attachments/assets/91ff0bf0-1bf6-4955-a5ad-5f35944b0613" />
+<img width="450" height="330" alt="image" src="https://github.com/user-attachments/assets/b7848530-a4fa-46c1-809a-2f9cc2ba59b7" />
+<img width="660" height="479" alt="image" src="https://github.com/user-attachments/assets/ff2fbc1b-f1f0-4fd4-922b-abf5339fba83" />
 
-## Genomic imprinting
-* differential gene expression depending whether it is inherited from mother or father -> causing same genetic material but different phenotype
-* affects gene expression but no sequence change
-* a reversible form of gene inactivation, not a mutation
-  - reversible process: **imprinting conversion**
-* regions have imprinting effect: rich in CpG islands
-<img width="470" height="360" alt="image" src="https://github.com/user-attachments/assets/fa349560-e0ee-455b-98c0-ee07aafb0b85" />
-<img width="400" height="280" alt="image" src="https://github.com/user-attachments/assets/c4c8899a-561c-4a59-942f-38e142c4adf4" />
-<img width="450" height="350" alt="image" src="https://github.com/user-attachments/assets/4895a289-852b-49c6-b7f6-76b9af0465ea" />
-<img width="330" height="150" alt="image" src="https://github.com/user-attachments/assets/4b3b37bf-6a76-448c-bca7-a92b991a14f4" />
+> Genetic -> DNA sequence variants        \
+>
+>                                           Gene regulation -> phenotype
+>
+> Environment -> Epigenetic modifications /
 
+## Imprinting
 * Evidence of genomic imprinting:
   1) phenotypes of triploids in humans
   2) expression of UPD
   3) expression of chromosomal deletions
   4) expression of specific genes
+* differential gene expression depends on parent of origin -> same genetic sequence but different phenotype
+* imprinted gene receive epigenetic mark(methylation) during gametogenesis
+* regions have imprinting effect: **rich in CpG islands**
+* mark is preserved in mitosis, but must be reversible in germline
+  - marks are same in daughter cells to make sure cells have memory that brain is still brain, liver is liver
+  - epigenetics have to be reset during or right after fertilization
+* controlled by imprinting center(IC)
+* a reversible form of gene inactivation, not a mutation
+  - reversible process: **imprinting conversion**
+
+<img width="330" height="150" alt="image" src="https://github.com/user-attachments/assets/4b3b37bf-6a76-448c-bca7-a92b991a14f4" />
+
+### Imprinting map
+1, 6, 7, 11, 13, 14, 15, 16, 18, 19, 20
+<img width="470" height="360" alt="image" src="https://github.com/user-attachments/assets/fa349560-e0ee-455b-98c0-ee07aafb0b85" />
+
+### Imprinting conversion
+<img width="450" height="350" alt="image" src="https://github.com/user-attachments/assets/4895a289-852b-49c6-b7f6-76b9af0465ea" />
+<img width="400" height="280" alt="image" src="https://github.com/user-attachments/assets/c4c8899a-561c-4a59-942f-38e142c4adf4" />
+<img width="360" height="280" alt="image" src="https://github.com/user-attachments/assets/9a812f6f-ab81-4bad-adbc-b435a8749662" />
+<img width="552" height="551" alt="image" src="https://github.com/user-attachments/assets/58c5a92d-f25c-4405-9bd6-baf03b904c7c" />
+
+### Imprinting pedigree
+<img width="623" height="249" alt="image" src="https://github.com/user-attachments/assets/486dd806-5089-4891-a9b7-7c4372323429" />
+
+
+
 
 ## Clinical examples of imprinting
 ### Triploidy (69,XXX, 69,XXY, 69,XYY)
@@ -61,6 +93,8 @@
 <img width="120" height="260" alt="image" src="https://github.com/user-attachments/assets/92f82170-f67d-4d65-bef3-9873beb73723" />
 
 ## Chromosome deletion syndromes because of imprinting
+<img width="384" height="309" alt="image" src="https://github.com/user-attachments/assets/1c29086b-e60e-4293-9fc1-286694299f5e" />
+
 ### Prader-Willi syndrome(PWS)
 * **Clinical features**
   - hyperphagia(constant hunger)
@@ -77,10 +111,13 @@
 ### Angelman syndrome(AS)
 * **Clinical features**
   - happy disposition(always happy, frequent laughter)
-  - ID
+  - ID, DD
+  - speech impair
   - bizarre, repetitive and symmetric ataxic movements
   - seizures
+  - microcephaly
   - typical face
+  - difficulty sleeping
 * **Etiology**
   - 70% 15q11-13(**maternal origin**)
     - 50% can be detected cytogenetically
