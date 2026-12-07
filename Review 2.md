@@ -124,6 +124,7 @@ karyotype
 ### C banding: 
 * stains **heterochromatin around centromere**
 * inherited SNPs on **1, 9, 16, Yq**
+  - can detect benign inversion in 1, 9, 16, Yq
 * **dicentric chromosomes** can be deteced
 * <img width="260" height="150" alt="image" src="https://github.com/user-attachments/assets/b315adfd-8b14-4be1-83fc-876f0dbb38fe" />
 
