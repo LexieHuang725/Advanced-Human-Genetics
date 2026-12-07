@@ -345,6 +345,7 @@ pedigree-specific transmission calculation may be more informative than a generi
 When we use them?
 * when affected males are lethal or only one isolated affected male, no previous family history
 * no specific de novo rate
+* apply to **DMD**
 
 ### Fitness (f)
 * Relative rate of reproduction
