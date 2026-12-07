@@ -121,7 +121,7 @@ Process: 5ml blood sample -> add PHA to stick red cells together -> culture medi
 * when a chromosome abnormality is highly suspected but shows a normal G-banded
 karyotype
 
-### Chromosome banding: 
+### C banding: 
 * stains **heterochromatin around centromere**
 * inherited SNPs on **1, 9, 16, Yq**
 * **dicentric chromosomes** can be deteced
