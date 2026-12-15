@@ -602,7 +602,7 @@ normal + mutant in same cell
 #### Analytic sensitivity vs. Clinical sensitivity
 analytic sensitivity detects the variant given positive lab result, whereas clinical sensitivity detects the medical condition given the positive lab result
 
-### Reasons for false positive
+### Reasons for false negative
 * insufficient analytic sensitivity
 * untested genes are causing the disease
   - **locus heterogeneity**
