@@ -56,6 +56,11 @@
 * **Recurrence**
   - 1 FDRs 3-5%
   - 2 FDRs 10%
+* Screen population with anatomy ultrasound and maternal serum AFP
+  - **High AFP**= marker for **NTD**, **low AFP**= marker for **T21**
+* More specific testing:
+  - Targeted spine ultrasound, [acetylcholinesterase] on amnio
+* Importance of **folic acid** → preconception and during gestation
 
 ## Pyloric Stenosis
 |Proband|Son|Daughter|
@@ -241,7 +246,7 @@
   - ID, DD
   - small hands and feet
   - difficulty sleeping
-* **Etiology**: LOF of multiple genes
+* **Etiology**: LOF of multiple genes, almost always *de novo*
   - 70% 15q11-13 deletion(**paternal origin**)
     - 50% a microdeletion can be detected cytogenetically
     - 20% a deletion of variable size can be detected by FISH
@@ -260,13 +265,13 @@
   - microcephaly
   - typical face
   - difficulty sleeping
-* **Etiology**
+* **Etiology** - almost always *de novo*
   - 70% 15q11-13 deletion(**maternal origin**)
     - 50% can be detected cytogenetically
     - 20% detected by FISH
   - 7% have paternal UPD(so no maternal allele)
   - 3% IC defect
-  - small number of patients have mutation in maternal copy of gene(E6-AP ubiquitinprotein ligase), which is normally expressed only from maternal allele in CNS
+  - mutation in **UBE3A**
   - 10-20% unknown
 <img width="180" height="160" alt="image" src="https://github.com/user-attachments/assets/62feeef0-54fb-4a7d-94ae-85412fc033e6" />
 
@@ -291,7 +296,7 @@ Paternal allele promotes growth, maternal allele represses growth. They balance 
 * **Etiology**
   - 50% LOM of IC2 on maternal chromosome
   - 5% GOM of IC1 on maternal chromosome
-  - 5% mutation of maternal CDKN1C allele
+  - 5% mutation of maternal **CDKN1C** allele
   - 20% paternal UPD of 11p15.5
   - 1% cytogenetic
   - 20% unknown
@@ -308,7 +313,7 @@ Paternal allele promotes growth, maternal allele represses growth. They balance 
 * abnormal regulation of genes on chromosome 11 + other causes - repression of growth
   - KCNQOT1, H19, CDKN1C, IGF2
 * **Etiology**
-  - LOM in paternal ICR1
+  - **LOM in paternal ICR1**
   - maternal UPD of chromosome 11
   - maternal UPD on chromosome 7
   - mosaic trisomy 7
@@ -342,7 +347,12 @@ congenital chloride diarrhea, and Bloom syndrome are reported
 * maternal
 <img width="360" height="280" alt="image" src="https://github.com/user-attachments/assets/40ed7c24-6a8d-4b8d-af38-4bd9ded51490" />
 
-## Mosaicism
+## Somatic Mosaicism
+* post-zygotic, mitotic
+* **Types**
+  - number of somatic cells - X/XY
+  - alleles of gene - NF1
+* mutation can occur somatically: nondisjunction, DNA damage
 * **example:** if neurofibromatosis mutation occur spontaneous in post zygotic cells, **somatic mosaicism** would occur
 * <img width="370" height="210" alt="image" src="https://github.com/user-attachments/assets/1fa732bd-21b8-4a21-9b6a-9ba95f5af933" />
 
@@ -393,6 +403,10 @@ cause human disease
 normal + mutant in same cell
 <img width="200" height="120" alt="image" src="https://github.com/user-attachments/assets/94c4600b-1726-435f-b369-150eb6c88c89" />
 
+* Variable in body cells have more/less affected mitochondria
+  - Due to random segregation of mitochondria during cell division (gene drift)
+  - May see higher heteroplasmy in muscle vs. blood
+
 ## Threshold effect
 * proportion threshold to express symptom
 * more mutant mtDNA, more severe symptom
@@ -426,6 +440,11 @@ normal + mutant in same cell
   - **CNV symptoms**(seizure, myoclonus, atxia, stroke, dementia)
   - **peripheral nervous system**(myopathy, neuropathy, axonal and demy)
   - **somatic symptom**(endocrine(diabete&thyroid), cardiac, deafness, renal disease, short stature)
+* **FOCUS ON**
+  - features
+  - age of onset(infant-Leigh)
+  - types of PV(deletion vs. SNV)
+  - mtDNA variant vs. nDNA variant
 
 ## Kearns-Sayre(KS) syndrome
 * **Clinical features**
@@ -548,14 +567,16 @@ normal + mutant in same cell
 
 ## Types
 * cytogenetic
-  - keryotype
+  - karyotype
   - FISH
   - comparative genomic hybridization
+  - CMA
 * biochemical
   - tandem mass spectrometry
   - enzyme/metabolic assay
 * molecular
   - specific mutations/polymorphism assay (PCR/sequencing/Southern Blotting)
+  - SB: DNA/ NB: RNA/ WB: protein
   - microarray
   - exome sequencing
   - whole genome sequencing
@@ -607,14 +628,16 @@ analytic sensitivity detects the variant given positive lab result, whereas clin
 * disease is misclassified
   - **penetrance/expressivity**
 * genotype not present in the tested cell population
+  - **mosaicism**
 * ethnicity-dependent variation in frequency of genotype
 
 ### Reasons for false positive
 * lack of analytic specificity
 * test is cross-reaching (testing for polymorphic marker near real mutation that causes disease)
 * genotype result is correct, but phenotype is not visible
-  - reduced penetrance
+  - **reduced penetrance**
 * disease has been clinically misclassified
+* pseudogene
 
 ### Technical issues
 * not all genes contributing to pathogenesis are known(eg.breast cancer)
