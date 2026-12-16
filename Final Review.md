@@ -525,18 +525,14 @@ normal + mutant in same cell
 * susceptibility to complex disease
 * cancer
 
-## MELAS GC concerns
-* diagnosis confirmed
-* is the risk 100%?
-* recurrence risks and clinical severity differ due to:
-  - heteroplasmy
-  - mosaicism
-  - random segregation
-  - threshold effect
-* prenatal diagnosis(CVS, amniocentesis, fetal muscle biopsy) - what will this tell them?
-* ART options?
-  - parents' nucleus + donor's mt
- <img width="400" height="500" alt="image" src="https://github.com/user-attachments/assets/72c2ff1c-ae12-4f04-ae1b-c011ad75860d" />
+## Trick to remember:
+- KSS — Eyes barely move.
+- Leigh — Eyes move involuntarily.
+- NARP — Cannot see well at night or peripherally.
+- LHON — Cannot see centrally.
+- MELAS — Brain cannot process vision during an episode.
+- MERRF — Look for muscle jerks first.
+  
 
 # Lesson 11 - Genetic Testing
 ## Uses
