@@ -793,3 +793,7 @@ relatives
 | **HIPAA** | 1996 | Health information privacy, insurance portability and certain group health coverage protections | **Does not broadly prohibit genetic discrimination** |
 | **GINA** | 2008 | Genetic discrimination in health insurance and employment | **Excludes life, disability and long-term care insurance** |
 | **NYS Civil Rights Law §79-L** | State law | Written informed consent and confidentiality for covered genetic testing | Does not guarantee life insurance eligibility |
+
+Things to remember:
+If methylation of the IC2 decrease but IC1 is normal in Beckwith, then it's maternal allele. If IC2⬇️ but IC1⬆️, then it's paternal UPD
+
